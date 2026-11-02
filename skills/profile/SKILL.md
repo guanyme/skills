@@ -103,9 +103,12 @@ Personal interactive shells on macOS, Linux, and Windows may define short aliase
 
 ## Long-running Tasks
 
-- Run time-consuming or resident processes (dev servers, watchers, long builds, crawlers, batch jobs, services) in Herdr panes. Use Herdr like tmux: a pane can run any command, not only coding agents.
+- Run time-consuming or resident processes (dev servers, watchers, long builds, crawlers, batch jobs, services) in a persistent terminal, chosen by where this session runs:
+  - `HC_TERMINAL_ID` set (Herdr app): use `hc`. Run `hc --skill` for syntax.
+  - Otherwise: use Herdr panes through the `herdr` CLI. Use Herdr like tmux: a pane can run any command, not only coding agents.
+  - If the user names a tool, use that one.
 - The `herdr` CLI reaches the local server from any shell, inside a Herdr pane or not, so the inside-only check in the `herdr` skill does not apply to these tasks.
-- Tasks for a VPS run on the VPS's own Herdr server, so they keep running after the SSH connection drops. Do not open a local pane that runs `ssh <host> <command>`.
+- Tasks for a VPS stay on the VPS's own Herdr server in every case, so they keep running after the SSH connection drops. Do not open a local pane that runs `ssh <host> <command>`.
 - Drive the remote Herdr with `ssh <host> herdr <command>` (e.g. `ssh <host> herdr pane ...`). Herdr is installed manually on each VPS; non-interactive SSH may not load the login `PATH`, so use the absolute path (often `~/.local/bin/herdr`) if `herdr` is not found.
 - Machines saved with `herdr machine add` can also be driven locally with `herdr --machine <label> <command>`; check `herdr machine list` first.
 - Take command syntax from the `herdr` skill and `herdr --help`.
