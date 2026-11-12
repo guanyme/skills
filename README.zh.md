@@ -4,6 +4,14 @@
 
 ## 安装
 
+全局安装后可在多个项目中使用。
+
+```bash
+npx skills add guanyme/skills -g
+```
+
+如果只在单个项目中使用，请在该项目目录运行以下命令。
+
 ```bash
 npx skills add guanyme/skills
 ```

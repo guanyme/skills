@@ -4,6 +4,14 @@
 
 ## Install
 
+Install globally to use the skills across projects:
+
+```bash
+npx skills add guanyme/skills -g
+```
+
+To install them for a single project, run this from the project directory:
+
 ```bash
 npx skills add guanyme/skills
 ```

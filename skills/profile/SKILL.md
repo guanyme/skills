@@ -1,6 +1,6 @@
 ---
 name: profile
-description: 'Use when starting or working on frontend or backend projects, choosing libraries, setting up JavaScript/TypeScript or Python tooling, installing dependencies, running scripts, formatting, linting, testing, managing runtime versions, writing commit messages or code comments, running long-running tasks, or installing agent skills. Covers the preferred stack (React with Next.js, TanStack Start or Vite SPA; uni-app for mini programs; Hono, NestJS), scenario libraries (TanStack Query, Table, Router, Form, Virtual, Zustand, Zod, next-intl, Paraglide, dnd-kit, React Flow, Recharts, GSAP), commit and comment language by Git remote (GitHub English, Codeup Chinese), Herdr for long-running tasks locally or on VPS, and default commands for mise, ni, nr, npx, na, uv, uvx, oxlint, oxfmt, npx skills, editor, shell, aliases, and code style. Avoid global pip installs.'
+description: 'Use when starting or working on frontend or backend projects, choosing libraries, setting up JavaScript/TypeScript or Python tooling, installing dependencies, running scripts, formatting, linting, testing, managing runtime versions, writing commit messages or code comments, running long-running tasks, or installing agent skills. Covers the preferred stack (React with Next.js, TanStack Start or Vite SPA; uni-app for mini programs; Hono, NestJS), scenario libraries (TanStack Query, Table, Router, Form, Virtual, Zustand, Zod, next-intl, Paraglide, dnd-kit, React Flow, Recharts, GSAP), commit and comment language by Git remote (GitHub English, Codeup Chinese), Herdr App and hc for long-running tasks locally or on a VPS, and default commands for mise, ni, nr, npx, na, uv, uvx, oxlint, oxfmt, npx skills, editor, shell, aliases, and code style. Avoid global pip installs.'
 ---
 
 # Profile
@@ -17,7 +17,11 @@ Default conventions for project setup, dependency management, and toolchain deci
 | Styling            | Tailwind CSS (including uni-app)                                     |
 | Desktop            | Electron, Tauri                                                      |
 | Backend            | Hono, NestJS, Better Auth, Drizzle, Bun                              |
-| Deploy             | Docker (compose), Vercel                                             |
+| Deploy             | Docker (compose), Vercel, Cloudflare                                 |
+
+## UI Design
+
+Use `#3498db` as the default brand color in both light and dark modes.
 
 ## Libraries
 
@@ -103,15 +107,10 @@ Personal interactive shells on macOS, Linux, and Windows may define short aliase
 
 ## Long-running Tasks
 
-- Run time-consuming or resident processes (dev servers, watchers, long builds, crawlers, batch jobs, services) in a persistent terminal, chosen by where this session runs:
-  - `HC_TERMINAL_ID` set (Herdr app): use `hc`. Run `hc --skill` for syntax.
-  - Otherwise: use Herdr panes through the `herdr` CLI. Use Herdr like tmux: a pane can run any command, not only coding agents.
-  - If the user names a tool, use that one.
-- The `herdr` CLI reaches the local server from any shell, inside a Herdr pane or not, so the inside-only check in the `herdr` skill does not apply to these tasks.
-- Tasks for a VPS stay on the VPS's own Herdr server in every case, so they keep running after the SSH connection drops. Do not open a local pane that runs `ssh <host> <command>`.
-- Drive the remote Herdr with `ssh <host> herdr <command>` (e.g. `ssh <host> herdr pane ...`). Herdr is installed manually on each VPS; non-interactive SSH may not load the login `PATH`, so use the absolute path (often `~/.local/bin/herdr`) if `herdr` is not found.
-- Machines saved with `herdr machine add` can also be driven locally with `herdr --machine <label> <command>`; check `herdr machine list` first.
-- Take command syntax from the `herdr` skill and `herdr --help`.
+- Use `hc` to run long builds, dev servers, watchers, and other long-running processes in persistent terminals. Use Herdr App to view and manage terminal windows.
+- Add `--outlive-parent` to `hc run` when a task needs to keep running after its parent terminal exits.
+- For VPS tasks, use `hc run --on <machine>` to start the process in a terminal on that VPS so it can survive an SSH disconnect.
+- Follow the `hc` skill for command syntax. If the user names a tool for the task, use that tool.
 
 ## Agent Skills
 
@@ -136,4 +135,3 @@ Manage skills with `npx skills`. A cloned project should come with the skills it
 | Line Endings | LF         |
 | Semicolons   | No         |
 | Quotes       | Single     |
-| Theme Color  | #3498db    |
