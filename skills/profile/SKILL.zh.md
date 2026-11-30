@@ -1,6 +1,6 @@
 ---
 name: profile
-description: 适用于新建或维护前后端项目、选择库、配置 JavaScript、TypeScript 或 Python 工具链、安装依赖、运行脚本、格式化、静态检查、测试、管理运行时版本、编写提交信息或代码注释、运行长任务和安装代理技能。包含 React、Next.js、TanStack Start、Vite SPA、uni-app、Hono 和 NestJS 等技术栈偏好，以及常用库、Git 语言约定、Herdr App 和 hc 用法、mise、ni、nr、npx、na、uv、uvx、oxlint、oxfmt、npx skills 与编码风格。避免使用全局 pip 安装。
+description: 适用于新建或维护前后端项目、选择库、配置 JavaScript、TypeScript 或 Python 工具链、安装依赖、运行脚本、格式化、静态检查、测试、管理运行时版本、编写提交信息或代码注释和安装代理技能。包含 React、Next.js、TanStack Start、Vite SPA、uni-app、Hono 和 NestJS 等技术栈偏好，以及常用库、Git 语言约定、mise、ni、nr、npx、na、uv、uvx、oxlint、oxfmt、npx skills 与编码风格。避免使用全局 pip 安装。
 ---
 
 # 个人开发规范
@@ -27,31 +27,30 @@ description: 适用于新建或维护前后端项目、选择库、配置 JavaSc
 
 遇到相应场景时优先考虑下表中的库。如果项目已经为同一用途选用了其他库，沿用项目现有选型。
 
-| 场景                              | 偏好                            |
-| --------------------------------- | ------------------------------- |
-| 全栈、SSR、内容站点和 SEO 站点    | Next.js                         |
-| 基于 TanStack Router 的全栈应用   | TanStack Start                  |
-| SPA（管理后台、桌面应用外壳）     | Vite + TanStack Router          |
-| UI 组件                           | 基于 Base UI 的 shadcn/ui       |
-| Next.js 国际化                    | next-intl                       |
-| TanStack Start 和 Vite SPA 国际化 | Paraglide JS                    |
-| 客户端状态                        | Zustand                         |
-| 异步数据获取和缓存                | TanStack Query                  |
-| 无样式表格与数据网格              | TanStack Table                  |
-| 类型安全的路由                    | TanStack Router                 |
-| 无样式表单                        | TanStack Form                   |
-| 长列表虚拟滚动                    | TanStack Virtual                |
-| 数据结构校验                      | Zod                             |
-| 日期处理                          | date-fns                        |
-| 拖放                              | dnd-kit                         |
-| 流程图和节点编辑器                | React Flow（`@xyflow/react`）   |
-| 图表                              | Recharts（通过 shadcn/ui 图表） |
-| 动画                              | GSAP（`@gsap/react`）           |
-| 大语言模型调用与流式输出          | Vercel AI SDK                   |
-| Markdown 和 AI 流式内容渲染       | Streamdown                      |
-| 性能优化                          | React Compiler                  |
-| 单元测试                          | Vitest                          |
-| 端到端测试                        | Playwright                      |
+| 场景                                                  | 偏好                            |
+| ----------------------------------------------------- | ------------------------------- |
+| 全栈、SSR、内容站点和 SEO 站点                        | Next.js                         |
+| 基于 TanStack Router 的全栈应用                       | TanStack Start                  |
+| SPA（管理后台、桌面应用外壳）                         | Vite + TanStack Router          |
+| UI 组件                                               | 基于 Base UI 的 shadcn/ui       |
+| Next.js App Router、TanStack Start 和 Vite SPA 国际化 | Paraglide JS                    |
+| 客户端状态                                            | Zustand                         |
+| 异步数据获取和缓存                                    | TanStack Query                  |
+| 无样式表格与数据网格                                  | TanStack Table                  |
+| 类型安全的路由                                        | TanStack Router                 |
+| 无样式表单                                            | TanStack Form                   |
+| 长列表虚拟滚动                                        | TanStack Virtual                |
+| 数据结构校验                                          | Zod                             |
+| 日期处理                                              | date-fns                        |
+| 拖放                                                  | dnd-kit                         |
+| 流程图和节点编辑器                                    | React Flow（`@xyflow/react`）   |
+| 图表                                                  | Recharts（通过 shadcn/ui 图表） |
+| 动画                                                  | GSAP（`@gsap/react`）           |
+| 大语言模型调用与流式输出                              | Vercel AI SDK                   |
+| Markdown 和 AI 流式内容渲染                           | Streamdown                      |
+| 性能优化                                              | React Compiler                  |
+| 单元测试                                              | Vitest                          |
+| 端到端测试                                            | Playwright                      |
 
 ## 工具链
 
@@ -104,13 +103,6 @@ macOS、Linux 和 Windows 上的个人交互式 shell 可以为常用 `nr` 脚�
 | 其他或无远程地址         | 沿用提交历史中的语言 | 沿用现有代码中的语言 |
 
 - 项目内的代理说明（`AGENTS.md`、`CLAUDE.md`）优先于这些默认约定。
-
-## 长时间运行的任务
-
-- 用 `hc` 在持久终端中运行耗时的构建、开发服务器、监听进程及其他长任务。通过 Herdr App 查看和管理终端窗口。
-- 如果任务需要在父终端退出后继续运行，为 `hc run` 添加 `--outlive-parent`。
-- VPS 上的任务使用 `hc run --on <machine>` 在目标 VPS 上启动，SSH 断开后仍可继续运行。
-- 命令用法参照 `hc` 技能。如果用户指定了某个工具，按其要求使用。
 
 ## 代理技能
 

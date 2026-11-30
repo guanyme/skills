@@ -22,7 +22,6 @@ npx skills add guanyme/skills
 | ---------- | -------------------------------------------------------- |
 | profile    | Tech stack, libraries, toolchain, and commit conventions |
 | convention | Project conventions and documentation standards          |
-| hc         | Herdr app terminals through `hc` and `herdr-app`         |
 
 ## License
 
