@@ -19,9 +19,13 @@ description: 适用于新建或维护前后端项目、选择库、配置 JavaSc
 | 后端     | Hono、NestJS、Better Auth、Drizzle、Bun                        |
 | 部署     | Docker（Compose）、Vercel、Cloudflare                          |
 
+搭建、审查或部署 Next.js App Router 项目时，阅读 [Next.js 与 Vercel](references/nextjs.zh.md)。
+
 ## UI 设计
 
 浅色和深色模式都使用 `#3498db` 作为默认品牌色。
+
+界面和正文优先使用 Inter，代码和等宽文本使用 Fira Code。新增图标默认使用 Lucide，品牌图标使用 Simple Icons。保留模板自带的图标。
 
 ## 库选型
 

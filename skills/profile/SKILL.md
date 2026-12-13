@@ -19,9 +19,13 @@ Default conventions for project setup, dependency management, and toolchain deci
 | Backend            | Hono, NestJS, Better Auth, Drizzle, Bun                              |
 | Deploy             | Docker (compose), Vercel, Cloudflare                                 |
 
+When setting up, reviewing or deploying a Next.js App Router project, read [Next.js and Vercel](references/nextjs.md).
+
 ## UI Design
 
 Use `#3498db` as the default brand color in both light and dark modes.
+
+Prefer Inter for UI and body text, and Fira Code for code and monospace text. For new icons, use Lucide by default and Simple Icons for brands. Keep icons supplied by the starter.
 
 ## Libraries
 
