@@ -1,6 +1,6 @@
 ---
 name: profile
-description: 'Use when starting or working on frontend or backend projects, choosing libraries, setting up JavaScript/TypeScript or Python tooling, installing dependencies, running scripts, formatting, linting, testing, managing runtime versions, writing commit messages or code comments, or installing agent skills. Covers the preferred stack (React with Next.js, TanStack Start or Vite SPA; uni-app for mini programs; Hono, NestJS), scenario libraries (TanStack Query, Table, Router, Form, Virtual, Zustand, Zod, Paraglide JS, dnd-kit, React Flow, Recharts, GSAP), commit and comment language by Git remote (GitHub English, Codeup Chinese), and default commands for mise, ni, nr, npx, na, uv, uvx, oxlint, oxfmt, npx skills, editor, shell, aliases, and code style. Avoid global pip installs.'
+description: 'Use when starting or working on frontend or backend projects, choosing libraries, setting up JavaScript/TypeScript or Python tooling, installing dependencies, running scripts, formatting, linting, testing, managing runtime versions, writing commit messages or code comments, or installing agent skills. Covers the preferred stack (React with Next.js, TanStack Start or Vite SPA; uni-app for mini programs; Hono, NestJS), scenario libraries (TanStack Query, Table, Router, Form, Virtual, Zustand, Zod, next-intl, Paraglide JS, dnd-kit, React Flow, Recharts, GSAP), commit and comment language by Git remote (GitHub English, Codeup Chinese), and default commands for mise, ni, nr, npx, na, uv, uvx, oxlint, oxfmt, npx skills, editor, shell, aliases, and code style. Avoid global pip installs.'
 ---
 
 # Profile
@@ -27,30 +27,31 @@ Use `#3498db` as the default brand color in both light and dark modes.
 
 Prefer these libraries when the scenario comes up. If the project already uses another library for the same job, follow the project.
 
-| Scenario                                                 | Preference                      |
-| -------------------------------------------------------- | ------------------------------- |
-| Full-stack, SSR, content and SEO sites                   | Next.js                         |
-| Full-stack apps built on TanStack Router                 | TanStack Start                  |
-| SPA (admin panels, desktop shells)                       | Vite + TanStack Router          |
-| UI components                                            | shadcn/ui on Base UI            |
-| i18n in Next.js App Router, TanStack Start, and Vite SPA | Paraglide JS                    |
-| Client state                                             | Zustand                         |
-| Async data fetching and caching                          | TanStack Query                  |
-| Headless tables and data grids                           | TanStack Table                  |
-| Type-safe routing                                        | TanStack Router                 |
-| Headless forms                                           | TanStack Form                   |
-| Long-list virtual scrolling                              | TanStack Virtual                |
-| Schema validation                                        | Zod                             |
-| Dates                                                    | date-fns                        |
-| Drag and drop                                            | dnd-kit                         |
-| Flow charts and node editors                             | React Flow (`@xyflow/react`)    |
-| Charts                                                   | Recharts (via shadcn/ui charts) |
-| Animation                                                | GSAP (`@gsap/react`)            |
-| LLM calls and streaming                                  | Vercel AI SDK                   |
-| Markdown and AI streaming output                         | Streamdown                      |
-| Performance                                              | React Compiler                  |
-| Unit testing                                             | Vitest                          |
-| E2E testing                                              | Playwright                      |
+| Scenario                                 | Preference                      |
+| ---------------------------------------- | ------------------------------- |
+| Full-stack, SSR, content and SEO sites   | Next.js                         |
+| Full-stack apps built on TanStack Router | TanStack Start                  |
+| SPA (admin panels, desktop shells)       | Vite + TanStack Router          |
+| UI components                            | shadcn/ui on Base UI            |
+| i18n in Next.js App Router               | next-intl                       |
+| i18n in TanStack Start and Vite SPA      | Paraglide JS                    |
+| Client state                             | Zustand                         |
+| Async data fetching and caching          | TanStack Query                  |
+| Headless tables and data grids           | TanStack Table                  |
+| Type-safe routing                        | TanStack Router                 |
+| Headless forms                           | TanStack Form                   |
+| Long-list virtual scrolling              | TanStack Virtual                |
+| Schema validation                        | Zod                             |
+| Dates                                    | date-fns                        |
+| Drag and drop                            | dnd-kit                         |
+| Flow charts and node editors             | React Flow (`@xyflow/react`)    |
+| Charts                                   | Recharts (via shadcn/ui charts) |
+| Animation                                | GSAP (`@gsap/react`)            |
+| LLM calls and streaming                  | Vercel AI SDK                   |
+| Markdown and AI streaming output         | Streamdown                      |
+| Performance                              | React Compiler                  |
+| Unit testing                             | Vitest                          |
+| E2E testing                              | Playwright                      |
 
 ## Toolchain
 

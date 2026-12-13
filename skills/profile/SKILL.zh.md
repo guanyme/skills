@@ -1,6 +1,6 @@
 ---
 name: profile
-description: 适用于新建或维护前后端项目、选择库、配置 JavaScript、TypeScript 或 Python 工具链、安装依赖、运行脚本、格式化、静态检查、测试、管理运行时版本、编写提交信息或代码注释和安装代理技能。包含 React、Next.js、TanStack Start、Vite SPA、uni-app、Hono 和 NestJS 等技术栈偏好，以及常用库、Git 语言约定、mise、ni、nr、npx、na、uv、uvx、oxlint、oxfmt、npx skills 与编码风格。避免使用全局 pip 安装。
+description: 适用于新建或维护前后端项目、选择库、配置 JavaScript、TypeScript 或 Python 工具链、安装依赖、运行脚本、格式化、静态检查、测试、管理运行时版本、编写提交信息或代码注释和安装代理技能。包含 React、Next.js、TanStack Start、Vite SPA、uni-app、Hono 和 NestJS 等技术栈偏好，以及常用库、国际化选型（next-intl、Paraglide JS）、Git 语言约定、mise、ni、nr、npx、na、uv、uvx、oxlint、oxfmt、npx skills 与编码风格。避免使用全局 pip 安装。
 ---
 
 # 个人开发规范
@@ -27,30 +27,31 @@ description: 适用于新建或维护前后端项目、选择库、配置 JavaSc
 
 遇到相应场景时优先考虑下表中的库。如果项目已经为同一用途选用了其他库，沿用项目现有选型。
 
-| 场景                                                  | 偏好                            |
-| ----------------------------------------------------- | ------------------------------- |
-| 全栈、SSR、内容站点和 SEO 站点                        | Next.js                         |
-| 基于 TanStack Router 的全栈应用                       | TanStack Start                  |
-| SPA（管理后台、桌面应用外壳）                         | Vite + TanStack Router          |
-| UI 组件                                               | 基于 Base UI 的 shadcn/ui       |
-| Next.js App Router、TanStack Start 和 Vite SPA 国际化 | Paraglide JS                    |
-| 客户端状态                                            | Zustand                         |
-| 异步数据获取和缓存                                    | TanStack Query                  |
-| 无样式表格与数据网格                                  | TanStack Table                  |
-| 类型安全的路由                                        | TanStack Router                 |
-| 无样式表单                                            | TanStack Form                   |
-| 长列表虚拟滚动                                        | TanStack Virtual                |
-| 数据结构校验                                          | Zod                             |
-| 日期处理                                              | date-fns                        |
-| 拖放                                                  | dnd-kit                         |
-| 流程图和节点编辑器                                    | React Flow（`@xyflow/react`）   |
-| 图表                                                  | Recharts（通过 shadcn/ui 图表） |
-| 动画                                                  | GSAP（`@gsap/react`）           |
-| 大语言模型调用与流式输出                              | Vercel AI SDK                   |
-| Markdown 和 AI 流式内容渲染                           | Streamdown                      |
-| 性能优化                                              | React Compiler                  |
-| 单元测试                                              | Vitest                          |
-| 端到端测试                                            | Playwright                      |
+| 场景                              | 偏好                            |
+| --------------------------------- | ------------------------------- |
+| 全栈、SSR、内容站点和 SEO 站点    | Next.js                         |
+| 基于 TanStack Router 的全栈应用   | TanStack Start                  |
+| SPA（管理后台、桌面应用外壳）     | Vite + TanStack Router          |
+| UI 组件                           | 基于 Base UI 的 shadcn/ui       |
+| Next.js App Router 国际化         | next-intl                       |
+| TanStack Start 和 Vite SPA 国际化 | Paraglide JS                    |
+| 客户端状态                        | Zustand                         |
+| 异步数据获取和缓存                | TanStack Query                  |
+| 无样式表格与数据网格              | TanStack Table                  |
+| 类型安全的路由                    | TanStack Router                 |
+| 无样式表单                        | TanStack Form                   |
+| 长列表虚拟滚动                    | TanStack Virtual                |
+| 数据结构校验                      | Zod                             |
+| 日期处理                          | date-fns                        |
+| 拖放                              | dnd-kit                         |
+| 流程图和节点编辑器                | React Flow（`@xyflow/react`）   |
+| 图表                              | Recharts（通过 shadcn/ui 图表） |
+| 动画                              | GSAP（`@gsap/react`）           |
+| 大语言模型调用与流式输出          | Vercel AI SDK                   |
+| Markdown 和 AI 流式内容渲染       | Streamdown                      |
+| 性能优化                          | React Compiler                  |
+| 单元测试                          | Vitest                          |
+| 端到端测试                        | Playwright                      |
 
 ## 工具链
 
